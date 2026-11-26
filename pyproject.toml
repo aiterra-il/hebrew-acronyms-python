@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hebrew-acronyms"
+dynamic = ["version"]
+description = "Hebrew acronyms dictionary (ראשי תיבות): 414 entries with lookup, search and expand() that turns צה״ל into צבא הגנה לישראל for TTS, voice agents and search"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Aiterra", email = "info@aiterra.co.il" }]
+keywords = ["hebrew", "acronyms", "abbreviations", "ראשי תיבות", "עברית", "israel", "tts", "text-to-speech", "text-normalization", "nlp", "rtl"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Natural Language :: Hebrew",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Text Processing :: Linguistic",
+  "Topic :: Multimedia :: Sound/Audio :: Speech",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://www.aiterra.co.il/tools/hebrew-acronyms"
+Repository = "https://github.com/aiterra-il/hebrew-acronyms-python"
+Issues = "https://github.com/aiterra-il/hebrew-acronyms-python/issues"
+"npm package" = "https://www.npmjs.com/package/hebrew-acronyms"
+Dataset = "https://huggingface.co/datasets/aiterra/hebrew-acronyms"
+Aiterra = "https://www.aiterra.co.il"
+
+[tool.setuptools]
+packages = ["hebrew_acronyms"]
+
+[tool.setuptools.dynamic]
+version = { attr = "hebrew_acronyms.__version__" }
+
+[tool.setuptools.package-data]
+hebrew_acronyms = ["py.typed"]
