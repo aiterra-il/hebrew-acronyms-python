@@ -23,7 +23,7 @@ The functions accept the Hebrew gershayim (״) and a plain quote ("), ignore nik
 pip install hebrew-acronyms
 ```
 
-No dependencies. Python 3.9 or newer. Type hints included.
+No dependencies. Python 3.10 or newer. Type hints included.
 
 ## Use
 
